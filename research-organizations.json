@@ -148,5 +148,9 @@
   "sloan": {
     "name": "Alfred P. Sloan Foundation",
     "url": "https://sloan.org/"
+  },
+  "internet-society-foundation": {
+    "name": "Internet Society Foundation",
+    "url": "https://www.isocfoundation.org/"
   }
 }
