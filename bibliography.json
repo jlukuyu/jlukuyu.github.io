@@ -1,5 +1,16 @@
 [
   {
+    "id": "J12",
+    "title": "e-boiling’s hidden role in household cooking fuel mix: A case study in Nairobi, Kenya",
+    "citation": "Vongaishe Mutatu, Austine Otieno, Paul Kyoma, June Lukuyu, Nathan Williams, Vijay Modi. Energy for Sustainable Development, 96, 102193 (January 2027).",
+    "year": 2027,
+    "type": "journal",
+    "url": "https://www.sciencedirect.com/science/article/pii/S097308262600270X",
+    "projects": [
+      "electric-cooking-nairobi"
+    ]
+  },
+  {
     "id": "J11",
     "title": "The Potential of Solar Integration for Meeting the Electrical Demands of Water Treatment and Delivery in Rural Alaska",
     "citation": "Rachel Pearson, June Lukuyu and Jessica Kaminsky. ACS ES&T Water (2026).",
