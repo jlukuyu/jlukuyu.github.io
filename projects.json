@@ -5,7 +5,7 @@
     "status": "Ongoing",
     "summary": "Measuring the energy and environmental footprint of computing in Uganda and Malawi and developing an energy score for PATIO’s resource provisioning.",
     "overview": [
-      "PATIO Phase II examines the energy requirements, affordability, and environmental impacts of edge and cloud computing in African energy markets, with a focus on Uganda and Malawi. Led by co-PI June Lukuyu, this research will review existing measurement approaches and work with MAREN and RENU to collect data from their computing infrastructure and PATIO sites. The findings will inform policymakers and stakeholders assessing computing investments on the continent.",
+      "PATIO Phase II examines the energy requirements, affordability, and environmental impacts of edge and cloud computing in African energy markets, with a focus on Uganda and Malawi. This research will review existing measurement approaches and work with MAREN and RENU to collect data from their computing infrastructure and PATIO sites. The findings will inform policymakers and stakeholders assessing computing investments on the continent.",
       "The team will develop an energy score for PATIO’s provisioning mechanism to help users understand the energy demands and environmental impacts of their computing tasks and to guide resource scheduling. The score will account for each site’s electricity mix, local and market-based emissions factors, embodied emissions of hardware, and other measurable indicators."
     ],
     "funding": "Internet Society Foundation",
