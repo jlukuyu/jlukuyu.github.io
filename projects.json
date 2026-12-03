@@ -41,7 +41,16 @@
     "publications": [],
     "resources": [],
     "sources": [],
-    "coverIcon": "cpu"
+    "coverIcon": "cpu",
+    "stockCover": {
+      "src": "cover-patio-network.jpg",
+      "alt": "Network cables connected to server ports",
+      "position": "50% 50%",
+      "creditName": "Brett Sayles",
+      "creditPlatform": "Pexels",
+      "source": "https://www.pexels.com/photo/close-up-photo-of-cables-plugged-into-the-server-2881233/",
+      "illustrative": true
+    }
   },
   {
     "slug": "community-defined-microgrid-resilience",

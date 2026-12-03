@@ -31,3 +31,5 @@ Stock licenses: [Unsplash](https://unsplash.com/license) · [Pexels](https://www
 - **User-centered design to promote electric cooking transitions in informal settlements** — `cover-solar-cooking-kampala.jpg` — equipment photograph from [Spotlight Kampala’s MECS-STARSS final report](https://spotlightkampala.com/sites/default/files/reports-file/User-centered%20design%20to%20promote%20electric%20cooking%20transitions%20in%20informal%20settlements%20FINAL.docx.pdf), PDF page 41.
 
 - **Community-Defined Microgrid Resilience Across Interdependent Services and Changing Climate Conditions** — `cover-sloan-microgrid.jpg` — [CHINA YU / Pexels](https://www.pexels.com/photo/industrial-facility-with-solar-panel-rooftop-35454187/).
+
+- **PATIO Phase II** — `cover-patio-network.jpg` — [Brett Sayles / Pexels](https://www.pexels.com/photo/close-up-photo-of-cables-plugged-into-the-server-2881233/)
