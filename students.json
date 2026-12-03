@@ -1165,9 +1165,10 @@
       },
       {
         "id": "patio",
-        "title": "PATIO Energy and Sustainability Score for Edge Computing",
-        "description": "Joined in Autumn 2026, expanding research into energy efficiency and sustainability in emerging computing infrastructure.",
-        "links": []
+        "title": "PATIO Phase II — Platform and Testbed for Improved Observability of African Networks",
+        "description": "Research on the energy and environmental footprint of computing in Uganda and Malawi, including an energy score for PATIO’s computing tasks and resource scheduling. Joined in Autumn 2026.",
+        "links": [],
+        "projectSlug": "patio-phase-ii"
       }
     ],
     "outputs": [],
