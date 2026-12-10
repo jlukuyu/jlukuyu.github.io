@@ -559,9 +559,9 @@
       {
         "quarter": "Autumn 2026",
         "year": 2026,
-        "title": "Upcoming milestones",
+        "title": "PhD candidacy & research presentation",
         "activities": [
-          "General Exam (scheduled)",
+          "Passed her general exam on November 18, 2026, and advanced to PhD candidacy. Her presentation was titled “Advancing Just Energy Transitions: Equitable & Inclusive Energy Infrastructure Planning in the Global South.”",
           "Presented early results from SEER at the Open Source in Energy Access Symposium (OSEAS), 26–27 October 2026, Kigali, Rwanda."
         ],
         "links": [
@@ -574,11 +574,10 @@
             "route": "research/seer"
           }
         ],
-        "status": "Scheduled",
         "image": {
-          "src": "ahana-oseas-2026.jpg",
-          "alt": "Ahana presenting SEER research to attendees at OSEAS 2026",
-          "caption": "Ahana shares early SEER results at OSEAS 2026 in Kigali, Rwanda."
+          "src": "ahana-general-exam-slides-2026.jpg",
+          "alt": "Ahana Mukherjee presenting at her general exam beside her slides",
+          "caption": "Ahana’s general exam, November 18, 2026."
         }
       }
     ],
@@ -689,7 +688,7 @@
         "links": []
       }
     ],
-    "updated": "October 2026"
+    "updated": "December 2026"
   },
   "kwame-donkor": {
     "timeline": [
