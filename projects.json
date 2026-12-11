@@ -1554,12 +1554,9 @@
   {
     "slug": "distribution-grid-data",
     "title": "Measuring the Value of Distribution-Level Data for Predicting Climate-Driven Grid Vulnerability in Data Sparse Settings",
-    "summary": "How much do more sensors and longer monitoring records improve estimates of power outages—and when are those improvements worth the cost?",
+    "summary": "Guiding cost-effective investment in grid monitoring to improve outage risk assessment and climate resilience in data-sparse settings.",
     "overview": [
-      "This project asks how much additional monitoring improves estimates of power outages in places with limited grid data. It uses two years (2022–2023) of detailed measurements from about 1,200 low-cost sensors at customer premises across Greater Accra, alongside public data on weather, tree cover, and building density.",
-      "A machine learning model will treat neighborhoods as a connected network, giving stronger links to nearby areas that may share electricity infrastructure. It will learn from neighborhoods with sensors to estimate hourly outages in those without them. The study will test different levels of sensor coverage and record length, checking performance on neighborhoods and time periods the model has not seen.",
-      "The results will show how much each additional investment in monitoring improves outage estimates. By comparing monitoring costs with the potential costs avoided through fewer false alarms and missed outages, the project aims to identify where more data is worth the investment—and where the benefits begin to level off.",
-      "Kwame began this research in Summer 2026 and presented a poster on the work at the Rwanda Climate Science Symposium."
+      "Reliable outage information is essential for targeting grid resilience investments, yet monitoring resources are limited. Drawing on evidence from Greater Accra, this research evaluates where additional sensors and longer data records can most improve outage risk estimates. Comparing these benefits with monitoring costs will help utilities, policymakers, and funders prioritize investments, reduce false alarms and missed outages, and extend reliable information to underserved areas."
     ],
     "status": "Ongoing",
     "partners": [],
